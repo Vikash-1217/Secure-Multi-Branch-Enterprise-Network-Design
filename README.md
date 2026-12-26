@@ -31,9 +31,13 @@ The network consists of:
 ## 🌐 Network IP Addressing
 
 ASA Inside - 10.0.10.254/24 
+
 ASA Outside - 203.0.113.2/30
+
 ASA DMZ - 172.16.100.1/24 
+
 Branch 1 VLANs - 192.168.10.0/24, 192.168.30.0/24, 192.168.50.0/24, 192.168.60.0/24
+
 Branch 2 VLANs - 192.168.20.0/24, 192.168.40.0/24, 192.168.70.0/24, 192.168.80.0/24
 
 ## 🔥 Security Implementation
